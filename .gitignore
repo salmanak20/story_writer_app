@@ -1,0 +1,64 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+analyze*.txt
+build_errors.txt
+devices.txt
+emulators.txt
+flutter_analyze_results.txt
+
+# Android
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.gradle/
+/android/.kotlin/
+/android/app/google-services.json
+/android/signing_report.txt
+*.jks
+*.keystore
+local.properties
+
+# iOS
+/ios/Pods/
+/ios/.symlinks/
+
+# Android-only publish scope
+/ios/
+/linux/
+/macos/
+/web/
+/windows/
+/test/
+firebase.json
+test_gauth.dart
+test_gemini.dart
+test_gemini2.dart
